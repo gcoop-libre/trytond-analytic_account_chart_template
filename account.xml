@@ -44,7 +44,7 @@
             sequence="20"/>
 
         <record model="ir.model.access" id="access_analytic_account_template">
-            <field name="model" search="[('model', '=', 'analytic_account.template')]"/>
+            <field name="model">analytic_account.template</field>
             <field name="perm_read" eval="True"/>
             <field name="perm_write" eval="False"/>
             <field name="perm_create" eval="False"/>
