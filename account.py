@@ -19,17 +19,16 @@ class AccountTemplate(ModelSQL, ModelView):
     'Analytic Account Template'
     __name__ = 'analytic_account.template'
 
-    name = fields.Char('Name', size=None, required=True, select=True)
-    code = fields.Char('Code', size=None, select=True)
+    name = fields.Char('Name', required=True)
+    code = fields.Char('Code')
     type = fields.Selection([
         ('root', 'Root'),
         ('view', 'View'),
         ('normal', 'Normal'),
         ('distribution', 'Distribution'),
         ], 'Type', required=True)
-    root = fields.Many2One('analytic_account.template', 'Root', select=True)
-    parent = fields.Many2One('analytic_account.template', 'Parent',
-        select=True)
+    root = fields.Many2One('analytic_account.template', 'Root')
+    parent = fields.Many2One('analytic_account.template', 'Parent')
     childs = fields.One2Many('analytic_account.template', 'parent',
         'Children')
     state = fields.Selection([
