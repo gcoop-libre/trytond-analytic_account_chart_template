@@ -59,7 +59,7 @@ exclude = ['doc']
 [tool.hatch.metadata.hooks.tryton]
 dependencies = []
 copyright = 'COPYRIGHT'
-readme = 'README'
+readme = 'README.rst'
 
 [tool.hatch.metadata.hooks.tryton-ar]
 
